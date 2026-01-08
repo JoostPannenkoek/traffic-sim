@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=Traffic Sim (NL)
+Comment=Traffic situation simulator (Dutch rules)
+Exec=traffic-sim
+Terminal=false
+Categories=Education;Science;
+# If you install an icon named "traffic-sim" into your icon theme, the taskbar/dock
+# will use it. For development you can also set Icon to an absolute path.
+Icon=traffic-sim

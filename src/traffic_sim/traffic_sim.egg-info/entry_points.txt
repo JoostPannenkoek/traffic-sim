@@ -1,0 +1,2 @@
+[console_scripts]
+traffic-sim = traffic_sim.app:main

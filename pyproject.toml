@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "traffic-sim"
+version = "0.1.0"
+description = "Traffic situation simulator (Dutch rules)"
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [{ name = "Jort Oosterveld" }]
+dependencies = [
+  "PySide6>=6.6",
+]
+
+[project.scripts]
+traffic-sim = "traffic_sim.app:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.package-data]
+traffic_sim = ["assets/**/*"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
